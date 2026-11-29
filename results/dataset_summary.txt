@@ -1,0 +1,26 @@
+Images: 7706
+XML files: 7706
+Total objects: 8203
+Images without XML: 0
+XML without image: 0
+Exact duplicate images: 0
+Images with no damage: 3921
+
+Class counts:
+cls
+D40     3187
+D20     2021
+D00     1555
+D44     1062
+D01      179
+D10       68
+D43       57
+D11       45
+D50       28
+D0w0       1
+
+Top resolutions:
+720x720    7706
+
+Brightness mean: 132.8
+Blur mean: 513.7 (sample 1500)
