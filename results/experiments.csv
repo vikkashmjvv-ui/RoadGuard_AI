@@ -1,0 +1,7 @@
+condition,experiment,images,precision,recall,f1,mAP50,mAP50_95,inference_ms
+clean,A: original YOLOv8,1156,0.551,0.24,0.334,0.232,0.092,32.5
+clean,B: + quality gate,1058,0.554,0.243,0.338,0.236,0.094,32.5
+blurred,A: original YOLOv8,1156,0.039,0.027,0.032,0.005,0.002,34.5
+blurred,B: + quality gate,0,,,,,,
+dark,A: original YOLOv8,1156,0.497,0.177,0.261,0.158,0.066,54.0
+dark,B: + quality gate,0,,,,,,
