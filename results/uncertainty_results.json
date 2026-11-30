@@ -1,0 +1,12 @@
+{
+  "temperature": 1.2999999999999998,
+  "ECE_test_before": 0.10005825682133822,
+  "ECE_test_after": 0.05308178825888212,
+  "NLL_test_before": 0.5234059841790712,
+  "NLL_test_after": 0.49711581105422964,
+  "shown_detections": 331,
+  "confident_n": 132,
+  "confident_precision": 0.7727272727272727,
+  "review_n": 199,
+  "review_precision": 0.5628140703517588
+}
