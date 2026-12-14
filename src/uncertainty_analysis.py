@@ -6,7 +6,7 @@ import matplotlib.pyplot as plt
 from ultralytics import YOLO
 
 D = os.path.join("dataset", "yolo")
-model = YOLO(os.path.join("models", "roadguard_v1_best.pt"))
+model = YOLO(os.path.join("models", "roadguard_v3_best.pt"))
 MIN_CONF, REVIEW_BELOW = 0.25, 0.5
 
 def iou(a, b):

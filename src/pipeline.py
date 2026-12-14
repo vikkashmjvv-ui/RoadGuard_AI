@@ -10,7 +10,7 @@ _model = None
 def get_model():
     global _model
     if _model is None:
-        _model = YOLO(os.path.join("models", "roadguard_v1_best.pt"))
+        _model = YOLO(os.path.join("models", "roadguard_v3_best.pt"))
     return _model
 
 def calibrate(c, T):
